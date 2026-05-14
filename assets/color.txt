@@ -1,0 +1,5 @@
+Primary Pink/Magenta: #E91E63 or #D23C82 (Used for the guard suits and "Play Now" button).[1]
+Deep Background Purple: #1A0B2E (The dark gradient at the top right).[1]
+Shadow Red: #4A0E0E (The darker red tones on the left).[1]
+Accent Yellow: #F9F525 (The small star icon).[1][4]
+Accent Cyan: #00E5FF (The blue diamond icon).[1]
